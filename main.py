@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-ENTRY = "At 1%, I become a bomb defuser: brightness down, apps closed, typing 'love you' one careful letter at a time."
+ENTRY = "At 1%, my phone becomes immortal: two hours of GPS, photos, and panic. At 100%, it dies before lunch from one app."
 
 
 def main():
